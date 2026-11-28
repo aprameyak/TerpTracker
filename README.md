@@ -28,4 +28,4 @@
 
 ## Deployment
 
-Visit the live site at [https://terp-tracker.aprameyak.workers.dev](https://terp-tracker.aprameyak.workers.dev)
+Visit the live site at [https://terptracker.aprameyakannan.com](https://terptracker.aprameyakannan.com)
